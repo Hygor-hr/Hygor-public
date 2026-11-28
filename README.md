@@ -13,6 +13,7 @@ Sou apaixonado por tecnologia, inteligência artificial e desenvolvimento de sol
 - 🤖 Inteligência Artificial
 - 🧠 Lógica de Programação e Algoritmos
 - 📊 Análise de Dados
+- 💻 Cibersegurança
 
 ## 🎓 Formação
 
