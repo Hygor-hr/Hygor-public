@@ -22,6 +22,8 @@ Sou apaixonado por tecnologia, inteligência artificial e desenvolvimento de sol
 
 - Fundamentos de Inteligência Artificial e Análise de Dados
 - Gemini Academy
+- Por dentro da Segurança Cibernética
+- Excel Básico
 
 ## 🚀 Características
 
