@@ -1,7 +1,7 @@
 
 # 👋 Olá! Eu sou o Hygor
 
-🎓 Estudante de Desenvolvimento de Sistemas | Tecnologia e Programação
+🎓 Estudante de Desenvolvimento de Sistemas | Tecnologia e Programação | Nascido em 17/09/2009
 
 Sou apaixonado por tecnologia, inteligência artificial e desenvolvimento de soluções. Estou sempre buscando aprender coisas novas e transformar conhecimento em projetos práticos.
 
