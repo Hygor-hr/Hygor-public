@@ -1,23 +1,27 @@
 
 # 👋 Olá! Eu sou o Hygor
 
-🎓 Estudante de Desenvolvimento de Sistemas | Tecnologia e Programação | Nascido em 17/09/2009
+🎓 Estudante de Desenvolvimento de Sistemas | Tecnologia e Programação |
 
 Sou apaixonado por tecnologia, inteligência artificial e desenvolvimento de soluções. Estou sempre buscando aprender coisas novas e transformar conhecimento em projetos práticos.
 
-## 💻 Tecnologias e conhecimentos
+## 💻 Tecnologias
 
 - 🐍 Python
+- 🔢 SQL
 - 🌐 HTML5
 - 🎨 CSS3
-- 🤖 Inteligência Artificial
-- 🧠 Lógica de Programação e Algoritmos
-- 📊 Análise de Dados
-- 💻 Cibersegurança
 
+## 🧠 Áreas de interesse
+
+- 🤖 Inteligência Artificial
+- 📊 Análise de Dados
+- 🔒 Cibersegurança
+- 🧩 Lógica de Programação e Algoritmos
+  
 ## 🎓 Formação
 
-- Técnico em Desenvolvimento de Sistemas
+- Técnico em Desenvolvimento de Sistemas (Em andamento)
 
 ## 📜 Certificações
 
