@@ -24,6 +24,7 @@ Sou apaixonado por tecnologia, inteligência artificial e desenvolvimento de sol
 - Gemini Academy
 - Por dentro da Segurança Cibernética
 - Excel Básico
+- CyBR – Princípios de Cibersegurança
 
 ## 🚀 Características
 
